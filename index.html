@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#080b12">
+    <title></title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar" data-i18n-aria="appHeaderAria">
+        <div>
+          <p class="kicker" data-i18n="kicker"></p>
+          <h1 data-i18n="title"></h1>
+        </div>
+        <div class="language-switch" role="group" data-i18n-aria="languageAria">
+          <p class="language-label" data-i18n="languageLabel"></p>
+          <button class="lang-button is-active" type="button" data-lang="ja" data-i18n="langJapanese"></button>
+          <button class="lang-button" type="button" data-lang="de" data-i18n="langGerman"></button>
+        </div>
+      </header>
+
+      <section class="instrument" aria-labelledby="display-title">
+        <div class="dial" aria-hidden="true">
+          <div class="ring ring-one"></div>
+          <div class="ring ring-two"></div>
+          <div class="ring ring-three"></div>
+          <div class="ring ring-four"></div>
+          <div class="ring ring-five"></div>
+          <div class="sight-line"></div>
+          <div class="moon"></div>
+        </div>
+        <div class="dial-readout">
+          <p class="label" id="display-title" data-i18n="currentView"></p>
+          <time id="mainTime" datetime=""></time>
+          <p id="relativeLabel" class="relative-label"></p>
+        </div>
+      </section>
+
+      <nav class="date-controls" data-i18n-aria="dateControlsAria">
+        <button type="button" id="prevDay" class="control-button" data-i18n-aria="prevDayAria">
+          <span aria-hidden="true">‹</span>
+          <span data-i18n="prevDay"></span>
+        </button>
+        <button type="button" id="todayButton" class="control-button today-button" data-i18n="today"></button>
+        <button type="button" id="nextDay" class="control-button" data-i18n-aria="nextDayAria">
+          <span data-i18n="nextDay"></span>
+          <span aria-hidden="true">›</span>
+        </button>
+      </nav>
+
+      <section class="calendar-grid" id="calendarGrid" data-i18n-aria="calendarsAria"></section>
+
+      <section class="description-panel" aria-live="polite">
+        <p class="label" id="descriptionTitle" data-i18n="tapPromptTitle"></p>
+        <p id="descriptionText" data-i18n="tapPromptText"></p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
